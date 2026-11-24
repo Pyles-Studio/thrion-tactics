@@ -55,7 +55,7 @@ Form answers used:
 | Field | Value |
 |---|---|
 | Team / company | Pyles Studio |
-| Contact | pylesstudio@gmail.com |
+| Contact | pylesstudio@gmail.com (Larissa); contact@thriontactics.eu since 24 Nov 2026 |
 | Game Link | https://gamejolt.com/games/ThrionTactics/807396 |
 | Press Kit | https://pyles-studio.github.io/thrion-tactics/ |
 | Trailer | https://youtu.be/5jNCCWCWdOY |
